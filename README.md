@@ -75,3 +75,4 @@ npm run dev
 For deeper configuration details and specific API endpoint routing, please consult the individual README files located in the `backend` and `frontend` subdirectories.
 "# survilance-project" 
 "# survilance-project" 
+"# survilance-project" 
