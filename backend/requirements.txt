@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+motor
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+opencv-python
+onnxruntime
+numpy
+twilio
+python-dotenv
+pydantic
+pydantic-settings
+email-validator
