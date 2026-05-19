@@ -17,7 +17,7 @@ This repository is split into two primary components:
     *   Provides analytical statistics on detected threats.
     *   Includes settings panels for dynamically configuring alert endpoints.
 
----
+----
 
 ## 🚀 Quick Start Guide
 
