@@ -18,7 +18,7 @@ This repository is split into two primary components:
     *   Includes settings panels for dynamically configuring alert endpoints.
 
 ---
-a
+
 ## 🚀 Quick Start Guide
 
 To run the full SecureVision stack locally, you need to set up both environments in separate terminal windows.
